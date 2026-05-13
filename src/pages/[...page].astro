@@ -1,0 +1,7 @@
+---
+export function getStaticPaths() {
+	return [{params: {page: "astro"}}, {params: {page: "astro/child"}}]
+
+}
+Astro.redirect(Astro.params.page)
+---
